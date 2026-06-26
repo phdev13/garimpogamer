@@ -34,8 +34,8 @@ export interface AdsConfig {
 
 export const adsConfig: AdsConfig = {
   enabled: process.env.NEXT_PUBLIC_ADS_ENABLED !== 'false',
-  provider: (process.env.NEXT_PUBLIC_ADS_PROVIDER as AdsConfig['provider']) || 'placeholder',
-  adsenseClientId: process.env.NEXT_PUBLIC_ADSENSE_CLIENT_ID || process.env.NEXT_PUBLIC_ADSENSE_CLIENT || '',
+  provider: (process.env.NEXT_PUBLIC_ADS_PROVIDER as AdsConfig['provider']) || 'adsense',
+  adsenseClientId: process.env.NEXT_PUBLIC_ADSENSE_CLIENT_ID || process.env.NEXT_PUBLIC_ADSENSE_CLIENT || 'pub-3877861704398920',
   adsenseSlotId: process.env.NEXT_PUBLIC_ADSENSE_SLOT_ID || '',
   maxPerPage: Number(process.env.NEXT_PUBLIC_ADS_MAX_PER_PAGE || 2),
   minCardsBetweenAds: Number(process.env.NEXT_PUBLIC_ADS_MIN_CARDS_BETWEEN || 8),

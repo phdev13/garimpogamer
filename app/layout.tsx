@@ -17,6 +17,9 @@ const spaceGrotesk = Space_Grotesk({
 export const metadata: Metadata = {
   title: 'Garimpo Gamer - O Portal Gamer Definitivo',
   description: 'Agregador automático de jogos legais, promoções, jogos grátis, demos, jogos indie e jogos para PC fraco.',
+  other: {
+    'google-adsense-account': 'ca-pub-3877861704398920',
+  },
 };
 
 export default function RootLayout({children}: {children: React.ReactNode}) {

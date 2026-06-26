@@ -1,0 +1,6 @@
+{
+  "name": "Garimpo Gamer",
+  "description": "Portal gamer automático, agregador de jogos legais, promoções, jogos grátis, demos, jogos indie e jogos para PC fraco.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

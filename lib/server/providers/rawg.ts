@@ -42,3 +42,25 @@ export async function searchRawgGames(query: string, pageSize = 20) {
     search_precise: 1,
   }));
 }
+
+export interface RawgGameDetails {
+  id: number;
+  name: string;
+  description_raw?: string;
+  background_image?: string;
+  background_image_additional?: string;
+  short_screenshots?: Array<{ id: number; image: string }>;
+  clip?: { clip?: string };
+  developers?: Array<{ name: string }>;
+  publishers?: Array<{ name: string }>;
+  platforms?: Array<{ platform?: { name?: string; slug?: string } }>;
+  genres?: Array<{ name?: string }>;
+  tags?: Array<{ name?: string }>;
+  released?: string;
+  rating?: number;
+  metacritic?: number;
+}
+
+export async function getRawgGameDetails(id: string | number) {
+  return fetchJson<RawgGameDetails>(buildUrl(`/games/${id}`, {}));
+}

@@ -162,6 +162,10 @@ async function mapDealToGame(deal: CheapSharkDeal, stores: StoreMap): Promise<Ga
       minimum: 'Requisitos mínimos não informados pela loja.',
       recommended: 'Requisitos recomendados não informados pela loja.',
     },
+    externalIds: {
+      steamAppId: deal.steamAppID || undefined,
+    },
+    steamAppId: deal.steamAppID || undefined,
   };
 }
 
@@ -245,6 +249,10 @@ async function fetchCatalog(): Promise<Game[]> {
         recommended: 'Não informado',
       },
       sourceType: 'catalog',
+      externalIds: {
+        rawgId: String(item.id),
+      },
+      rawgId: String(item.id),
     };
   });
 
@@ -358,6 +366,10 @@ export async function searchCentralGames(query?: string) {
       recommended: 'Não informado',
     },
     sourceType: 'catalog' as const,
+    externalIds: {
+      rawgId: String(item.id),
+    },
+    rawgId: String(item.id),
   }));
 
   const mappedWikidata = wikidataMatches.map((item) => ({
